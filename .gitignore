@@ -1,0 +1,22 @@
+
+# Secrets
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# Generated order data
+data/orders.csv
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
