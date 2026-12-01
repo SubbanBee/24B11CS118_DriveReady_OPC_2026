@@ -1,4 +1,3 @@
-@'
 # Secrets
 .env
 .env.*
@@ -14,10 +13,15 @@ venv/
 # Generated order data
 **/data/orders.csv
 
+# Logs
+**/team.log
+
 # IDE
 .vscode/
 
 # OS
 .DS_Store
 Thumbs.db
-'@ | Set-Content .gitignore
+
+# Generated Chroma database
+**/data/chroma/
